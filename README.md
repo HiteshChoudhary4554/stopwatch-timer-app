@@ -2,6 +2,10 @@
 
 A React app with a stopwatch and a countdown timer.
 
+## Live Link
+
+https://stopwatch-timer-app-eight.vercel.app
+
 ## Tech stack
 
 React 19, Vite, JavaScript, CSS
@@ -24,10 +28,7 @@ React 19, Vite, JavaScript, CSS
 You need Node.js 22.13+ and pnpm.
 
 ```bash
-git clone https://github.com/HiteshChoudhary4554/Stopwatch-And-Timer-App.git
+git clone [https://github.com/HiteshChoudhary4554/Stopwatch-And-Timer-App.git](https://github.com/HiteshChoudhary4554/Stopwatch-And-Timer-App.git)
 cd Stopwatch-And-Timer-App
 pnpm install
 pnpm dev
-```
-
-Open http://localhost:5173
